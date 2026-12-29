@@ -1,0 +1,9 @@
+pair	left	right	left_label	right_label	focus
+1	This camera is worth the price.	This camera is not worth the price.	1	0	отрицание
+2	I would not recommend this little cafe.	I would recommend this little cafe.	0	1	отрицание
+3	The ending made sense.	The ending made no sense.	1	0	отрицание
+4	The service was not good.	The service was good.	0	1	отрицание
+5	The food was great but the service ruined the evening.	The service was slow but the food made the evening wonderful.	0	1	контраст
+6	A slow start but I loved the film overall.	A strong start but I hated the film overall.	1	0	контраст
+7	The screen is sharp but the phone is unusable.	The screen is dim but the phone is a great buy.	0	1	контраст
+8	Despite a long wait I would happily return.	Despite a short wait I would never return.	1	0	контраст

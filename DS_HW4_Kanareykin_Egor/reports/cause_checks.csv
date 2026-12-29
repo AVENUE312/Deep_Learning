@@ -1,0 +1,11 @@
+причина,сложная фраза,простая фраза,p1 сложной,p1 простой,как ожидалось
+А,I was not disappointed.,I was pleased.,0.0244265329092741,0.9884198904037476,True
+А,You will not regret this purchase.,You will love this purchase.,0.04099060222506523,0.9826626777648926,True
+А,The phone never fails.,The phone always works.,0.023264911025762558,0.9870928525924683,True
+А,There is nothing bad about this place.,Everything is good about this place.,0.012892814353108406,0.9853639006614685,True
+А,I had no problems with the delivery.,The delivery was fine.,0.03215649351477623,0.9369382858276367,True
+Б,I am very satisifed.,I am very satisfied.,0.07316415756940842,0.9782986640930176,True
+Б,The food was delicous.,The food was delicious.,0.5555666089057922,0.989406168460846,False
+Б,An excelent movie.,An excellent movie.,0.9861196279525757,0.9918208122253418,False
+Б,This phone is amazng.,This phone is amazing.,0.542407751083374,0.9904749989509583,False
+Б,A beautful film.,A beautiful film.,0.9690892696380615,0.991384744644165,False

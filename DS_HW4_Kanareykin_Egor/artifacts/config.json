@@ -1,0 +1,15 @@
+{
+ "chosen": "full",
+ "best_epoch": {
+  "frozen": 3,
+  "full": 3
+ },
+ "best_linear": "char",
+ "C": 100.0,
+ "seed": 42,
+ "batch_size": 32,
+ "max_length": 96,
+ "epochs": 4,
+ "head_lr": 0.001,
+ "encoder_lr": 0.0002
+}

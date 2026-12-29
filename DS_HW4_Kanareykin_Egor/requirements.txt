@@ -1,0 +1,11 @@
+numpy==2.2.3
+pandas==2.2.3
+scikit-learn==1.6.1
+matplotlib==3.10.1
+torch==2.16.0
+sacrebleu==2.6.0
+transformers==5.1.0
+safetensors>=0.5,<1
+ipykernel>=6.29,<8
+ipywidgets>=8,<9
+jupyterlab>=4,<5
